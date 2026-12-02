@@ -29,6 +29,20 @@ Tasks with these prefixes typically touch these repos together:
 
 - **PREFIX**: repo-a + repo-b
 
+## Release announcements
+
+<Read by `/release-announcement`. Delete this section if not using it.>
+Default language: <`is`, `en`, ...>
+Language notes: <per language: form of address, glossary of established terms>
+
+
+| Repo | Customer-facing name | Product areas (who uses them) |
+|------|----------------------|-------------------------------|
+| `repo-a` | <name customers know> | <area (audience); area (audience)> |
+
+- Sign-off: <...>
+- Support contact line: <...>
+
 ## Gate configuration
 
 <Which repos have a pinned validation gate (tests/lint/format commands) and

@@ -44,6 +44,10 @@ task-start TASK-124 repo-a repo-b
 
 # After the PRs merge: transition the ticket to done, mark completed, remove worktrees
 task-finish TASK-123 --cleanup
+
+# Draft a plain-language customer/staff announcement from published releases
+#   (config: "Release announcements" in CLAUDE.local.md; never sends anything)
+/release-announcement repo-a since v1.4.0
 ```
 
 When a user says "work on TASK-123":
